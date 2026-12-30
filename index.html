@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Secret Santa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Qar (bütün səhifənin üstündə) -->
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <!-- Yeni il işıqları (lampalar JS ilə yaranır) -->
+  <div class="lights" id="lights" aria-hidden="true"></div>
+
+  <!-- Naviqasiya -->
+  <header class="nav">
+    <a class="logo" href="#home">🎁 Secret Santa </a>
+    <button class="burger" id="burger" aria-label="Menyu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#home">Ana səhifə</a>
+      <a href="#surprise">Sürpriz</a>
+      <a href="#gift">Hədiyyə</a>
+      <a href="#wishes">Arzular</a>
+      <a href="#memories">Xatirələr</a>
+      <a href="#countdown">Geri sayım</a>
+    </nav>
+  </header>
+
+  <main> 
+  
+
+    </section>
+    <!-- 1. Ana səhifə -->
+    <section id="home" class="hero">
+      <div class="ornaments" aria-hidden="true"><span>🎄</span><span>⭐</span><span>🔔</span><span>❄️</span></div>
+      <p class="eyebrow">Yalnız sənin üçün hazırlanıb</p>
+      <h1>Arzu xala,<br><span>Yeni ilin mübarək!</span></h1>
+      <p class="lead">Bu sayt hamı üçün deyil. Bir nəfər üçündür: evə istilik, üzümüzə təbəssüm gətirən xalam üçün. 💚</p>
+      <a class="btn" href="#surprise">Sürprizə keç ✨</a>
+    </section>
+
+ 
+
+    <!-- 2. Sürpriz qutusu -->
+    <section id="surprise">
+      <h2>Sürpriz qutusu</h2>
+      <p class="sub">İçində nə var? Açmadan bilməyəcəksən.</p>
+      <div class="box-area" id="boxArea">
+        <div class="stage">
+          <div class="box-back"></div>
+          <img class="pop p1" src="WhatsApp Image 2026-12-30 at 17.28.04 (1).jpeg" alt="Sürpriz foto 1">
+          <img class="pop p2" src="WhatsApp Image 2026-12-30 at 17.28.04 (2).jpeg" alt="Sürpriz foto 2">
+          <img class="pop p3" src="WhatsApp Image 2026-12-30 at 17.28.05 (3).jpeg" alt="Sürpriz foto 3">
+          <div class="box-front">
+            <p class="secret" id="secret" aria-live="polite">Əsl sürpriz kağızların arasında gizlənib... Diqqətlə bax! ✨</p>
+          </div>
+          <div class="lid"><div class="bow">🎀</div></div>
+        </div>
+        <button class="btn" id="boxBtn" aria-expanded="false">Qutunu aç</button>
+      </div>
+    </section>   
+     <!-- 3. Hədiyyə -->
+    <section id="gift">
+      <h2>Sənin hədiyyən</h2>
+      <div class="gift-grid">
+        <img class="reveal" src="images/notebook.jpg" alt="Hədiyyə bloknot">
+        <div class="reveal card">
+          <h3>Bir bloknot 📔</h3>
+          <p>İçindəki səhifələr hələ boş görünə bilər, amma onlar yeni planlarını, gözəl fikirlərini və 2027-nin ən yaxşı günlərini gözləyir.</p>
+          <p>Bir məsləhət: onu tələsmədən vərəqlə… 😉</p>
+        </div>
+      </div>
+
+    <!-- 4. Arzular -->
+    <section id="wishes">
+      <h2>Sənə arzularım</h2>
+      <div class="card letter">
+        <p class="reveal">Əziz Arzu xala,</p>
+        <p class="reveal">Yeni ildə evindən gülüş, süfrəndən bərəkət, ürəyindən rahatlıq əskik olmasın.</p>
+        <p class="reveal">Canın sağlam olsun, yorğunluğun tez çıxsın, gözlədiyin xəbərlər xoş gəlsin.</p>
+        <p class="reveal">Həmişə başqalarını düşünürsən. 2027-də bir az da özünü sevindirməyə vaxt tap.</p>
+        <p class="reveal">Yaxşı ki, varsan. Səni çox sevirəm! ❤️</p>
+        <p class="reveal sign">Sevgi ilə, səni çox istəyən doğman</p>
+      </div>
+    </section>
+
+    <!-- 5. Xatirələr (qutudakı fotolardan ayrıdır) -->
+    <section id="memories">
+      <h2>Xatirələr</h2>
+      <p class="sub">Böyük baxmaq üçün fotoya toxun.</p>
+      <div class="gallery">
+        <button class="photo reveal"><img src="WhatsApp Image 2026-12-30 at 17.28.04 (1).jpeg" alt="Xatirə 1" loading="lazy"><span></span></button>
+        <button class="photo reveal"><img src="WhatsApp Image 2026-12-30 at 17.28.04 (2).jpeg" alt="Xatirə 2" loading="lazy"><span></span></button>
+        <button class="photo reveal"><img src="WhatsApp Image 2026-12-30 at 17.28.04.jpeg" alt="Xatirə 3" loading="lazy"><span></span></button>
+        <button class="photo reveal"><img src="WhatsApp Image 2026-12-30 at 17.28.05 (1).jpeg" alt="Xatirə 4" loading="lazy"><span></span></button>
+        <button class="photo reveal"><img src="WhatsApp Image 2026-12-30 at 17.28.05 (4).jpeg" alt="Xatirə 5" loading="lazy"><span></span></button>
+        <button class="photo reveal"><img src="WhatsApp Image 2026-12-30 at 17.28.05.jpeg" alt="Xatirə 6" loading="lazy"><span></span></button>
+      </div>
+    </section>
+
+    <!-- 6. Geri sayım -->
+    <section id="countdown">
+      <h2 id="countTitle">2027-yə qədər</h2>
+      <div class="timer">
+        <div><b id="d">0</b><span>Gün</span></div>
+        <div><b id="h">00</b><span>Saat</span></div>
+        <div><b id="m">00</b><span>Dəqiqə</span></div>
+        <div><b id="s">00</b><span>Saniyə</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Arzu xala üçün sevgi ilə hazırlanıb 🎄</footer>
+
+  <!-- Musiqi -->
+  <button class="music" id="musicBtn" aria-pressed="false">🎵 Musiqi</button>
+  <audio id="audio" src="gr0za-christmas-christmas-music-639246.mp3" loop preload="none"></audio>
+
+  <!-- Böyük foto pəncərəsi -->
+  <dialog id="lightbox">
+    <button id="closeBox" aria-label="Bağla">✕</button>
+    <img id="bigImg" src="images/memory-1.jpg" alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
